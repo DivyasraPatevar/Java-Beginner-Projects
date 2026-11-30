@@ -1,0 +1,141 @@
+Object-Oriented Thinking and Java Overview Quiz
+
+1. Object-oriented thinking is primarily a way of ________.
+* Writing code
+* Viewing the world
+* Designing hardware
+* Testing software
+ANSWER: Viewing the world
+
+2. In object-oriented programming, an object is also called a(n) ________.
+* Function
+* Agent
+* Variable
+* Operator
+ANSWER: Agent
+
+3. Objects communicate with each other by sending ________.
+* Variables
+* Packages
+* Messages
+* Classes
+ANSWER: Messages
+
+4. The behavior of an object is defined by its ________.
+* Variables
+* Methods
+* Packages
+* Libraries
+ANSWER: Methods
+
+5. In OOP, the duties assigned to an object are called ________.
+* Properties
+* Responsibilities
+* Exceptions
+* Interfaces
+ANSWER: Responsibilities
+
+6. A class is a ________ for creating objects.
+* Variable
+* Blueprint
+* Method
+* Package
+ANSWER: Blueprint
+
+7. An object created from a class is called a(n) ________.
+* Method
+* Instance
+* Package
+* Exception
+ANSWER: Instance
+
+8. A collection of related classes organized in parent-child relationships forms a ________.
+* Class Hierarchy
+* Method Chain
+* Package
+* Loop
+ANSWER: Class Hierarchy
+
+9. Which OOP concept allows a class to acquire properties from another class?
+* Polymorphism
+* Inheritance
+* Abstraction
+* Encapsulation
+ANSWER: Inheritance
+
+10. The class whose properties are inherited is called the ________.
+* Child Class
+* Derived Class
+* Superclass
+* Object Class
+ANSWER: Superclass
+
+11. The process of associating a method call with its implementation is called ________.
+* Encapsulation
+* Method Binding
+* Overloading
+* Compilation
+ANSWER: Method Binding
+
+12. Which concept allows a subclass to provide a specific implementation of a method already defined in the superclass?
+* Inheritance
+* Overriding
+* Overloading
+* Abstraction
+ANSWER: Overriding
+
+13. An exception in Java is an event that occurs during ________.
+* Compilation
+* Execution
+* Installation
+* Documentation
+ANSWER: Execution
+
+14. Which of the following is NOT a core object-oriented concept?
+* Inheritance
+* Encapsulation
+* Polymorphism
+* Debugging
+ANSWER: Debugging
+
+15. Java was originally developed by ________.
+* Microsoft
+* Sun Microsystems
+* IBM
+* Oracle
+ANSWER: Sun Microsystems
+
+16. The project that led to the development of Java was initially called ________.
+* Green Project
+* Blue Project
+* Java Project
+* Oak Project
+ANSWER: Green Project
+
+17. Java was initially named ________.
+* Cocoa
+* Oak
+* Maple
+* Pine
+ANSWER: Oak
+
+18. Java was officially introduced in the year ________.
+* 1991
+* 1993
+* 1995
+* 1998
+ANSWER: 1995
+
+19. The creator of Java is ________.
+* Dennis Ritchie
+* James Gosling
+* Bjarne Stroustrup
+* Guido van Rossum
+ANSWER: James Gosling
+
+20. Which company currently owns Java after acquiring Sun Microsystems?
+* IBM
+* Oracle
+* Google
+* Apple
+ANSWER: Oracle
